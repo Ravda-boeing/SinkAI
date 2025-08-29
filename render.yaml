@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sinkai-chatbot
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn gemini_bot:app"
